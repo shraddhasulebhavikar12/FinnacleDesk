@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.
+1.Each part has a separate jo and for making the system easier to manage
 2.
 3.
-4.
-5.
+4.user sees a error message.
+5.Only made-up data is sent to the model, and sensitive information like api key is kept safe in the .env file.
 6.
-7.
-8.
+7.one answer costs 86 tokens in 0.87 seconds.
+8.a chatbot.
