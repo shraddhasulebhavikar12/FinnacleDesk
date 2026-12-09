@@ -118,3 +118,14 @@ Writing requirements.md now.
 **Done:** Implemented call_gemini() with retry logic, ran all tests. Unit tests: 6 passed. CLI test: retry logic verified (3 attempts with correct waits). Integration tests: 6/7 passed (1 failed due to API rate limit, not code error).
 
 **Decision:** Updating audit and guide-state, then staging files and checking for keys before commit.
+
+## Finish, 2026-12-09T13:55:41Z
+**Student said:** (Approved commit)
+
+**Done:** 
+- Key check on staged files: `git grep --cached -lE "AIza[0-9A-Za-z_-]{30}|lsv2_[a-z]{2}_"` found nothing (no keys in staged files)
+- Staged files: gemini_client.py and all guide-docs files
+- Committed with message "Module 1: the Gemini call" (commit 54ce0d0)
+- Cleaned up temporary test output files
+
+**Decision:** Module 1 complete. The Gemini call is implemented, tested, and committed.
