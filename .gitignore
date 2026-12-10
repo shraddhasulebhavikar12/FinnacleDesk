@@ -39,9 +39,6 @@ chroma.sqlite3
 .DS_Store
 Thumbs.db
 
-# Test output files
-*_output.txt
-*_result.txt
-ask*.txt
-test_results_summary.txt
-output.txt
+# Claims database (Module 4)
+data/claims.db
+data/claims.db-journal
