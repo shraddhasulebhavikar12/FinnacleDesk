@@ -38,3 +38,10 @@ chroma.sqlite3
 # OS
 .DS_Store
 Thumbs.db
+
+# Test output files
+*_output.txt
+*_result.txt
+ask*.txt
+test_results_summary.txt
+output.txt
