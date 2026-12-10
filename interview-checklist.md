@@ -35,11 +35,11 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
-1.Each part has a separate jo and for making the system easier to manage
-2.
+1.Each part has a separate job and for making the system easier to manage.
+2.We use RAG to find rules first and then AI answers using those rules, so we can verify.
 3.
 4.user sees a error message.
 5.Only made-up data is sent to the model, and sensitive information like api key is kept safe in the .env file.
-6.
+6.cosine similarity,chroma,vector database.
 7.one answer costs 86 tokens in 0.87 seconds.
-8.a chatbot.
+8.A chatbot.I built my assigned modules step by step, tested them, tracked changes using Git with Kiro's guidance.
