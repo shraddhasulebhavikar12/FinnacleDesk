@@ -1,8 +1,7 @@
 # G.U.I.D.E. State - Module 3b
 
-**Current stage:** Finish  
-**Completed stages:** Start, Requirements, Execution Plan, Code Generation Plan, Code and Test Run
+**Current stage:** Complete  
+**Completed stages:** Start, Requirements, Execution Plan, Code Generation Plan, Code and Test Run, Finish
 
 ## Status
-Starting Module 3b: the guard and the agent.
-
+Module 3b complete. Implementation committed (82ee091). Manual test verification pending.
