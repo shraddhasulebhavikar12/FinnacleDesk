@@ -37,9 +37,9 @@ For each question, write two or three sentences in your own words, with one real
 
 1.Each part has a separate job and for making the system easier to manage.
 2.We use RAG to find rules first and then AI answers using those rules, so we can verify.
-3.
+3.The agent cannot approve claims on its own; a manager must approve them using secure links that work only once and get expired.
 4.user sees a error message.
 5.Only made-up data is sent to the model, and sensitive information like api key is kept safe in the .env file.
-6.cosine similarity,chroma,vector database.
+6.cosine similarity,chroma,vector database.HMAC signatures
 7.one answer costs 86 tokens in 0.87 seconds.
-8.A chatbot.I built my assigned modules step by step, tested them, tracked changes using Git with Kiro's guidance.
+8.A chatbot.I built my assigned modules step by step, tested them, tracked changes using Git with Kiro's guidance.I built secure approval links, tested them and made sure expired or changed links are rejected and only the first click counts.
